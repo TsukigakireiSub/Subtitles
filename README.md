@@ -1,9 +1,9 @@
 # Tsukigakirei (Anti-DEI) Subtitles Archive
 本仓库存放由今晚月色真美（种族骑士团）翻译制作的字幕。
 
-若有需要，请前往 [仓库](https://github.com/KneegrowKiller/Subtitles/tree/main/Subs) 下载
+若有需要，请前往仓库下载
 
-关于字幕的详情，请前往 [项目表](https://github.com/users/KneegrowKiller/projects/4) 查看
+关于字幕的详情，请前往 [项目表](https://github.com/users/TsukigakireiSub/projects/1) 查看
 
 <br>
 
@@ -14,7 +14,7 @@
 <br>
 
 ## 反馈或建议
-* 可前往 [Issues](https://github.com/KneegrowKiller/Subtitles/issues) 留言
+* 可前往 [Issues](https://github.com/TsukigakireiSub/Subtitles/issues) 留言
 * 可在 [Bilibili](https://space.bilibili.com/4383717) 或 [ACFUN](https://www.acfun.cn/u/11840190) 私信我
 <br>
 
