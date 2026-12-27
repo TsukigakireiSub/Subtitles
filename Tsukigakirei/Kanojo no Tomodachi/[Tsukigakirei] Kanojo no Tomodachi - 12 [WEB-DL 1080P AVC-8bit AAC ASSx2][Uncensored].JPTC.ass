@@ -12,12 +12,6 @@ YCbCr Matrix: TV.709
 PlayResX: 1920
 PlayResY: 1080
 
-[Aegisub Project Garbage]
-Video Zoom Percent: 0.500000
-Scroll Position: 304
-Active Line: 313
-Video Position: 5213
-
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Staff,思源宋体,72,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
@@ -114,7 +108,7 @@ Dialogue: 0,0:03:17.07,0:03:18.89,JP,,0,0,0,,頑張ってね
 Dialogue: 0,0:03:25.68,0:03:27.66,JP,,0,0,0,,あれ？なんで？
 Dialogue: 0,0:03:28.27,0:03:31.40,JP,,0,0,0,,ダメダメ　スマイル　スマイル
 Dialogue: 0,0:03:31.84,0:03:34.84,JP,,0,0,0,,なんだろ　止まらないな…
-Dialogue: 0,0:03:41.43,0:03:43.40,JP,,0,0,0,,そろそろ試験の時間になります
+Dialogue: 0,0:03:41.43,0:03:43.40,JP,,1080,0,0,,そろそろ試験の時間になります
 Dialogue: 0,0:03:43.79,0:03:46.39,JP,,0,0,0,,筆記用具以外はカバンの中にしまうように
 Dialogue: 0,0:03:51.95,0:03:53.67,JP,,0,0,0,,では　始めてください
 Dialogue: 0,0:03:58.36,0:04:02.06,JP,,0,0,0,,おい　古河　お前進路どうすんだ
@@ -257,7 +251,7 @@ Dialogue: 1,0:03:17.07,0:03:18.89,CN,,0,0,0,,加油
 Dialogue: 1,0:03:25.68,0:03:27.66,CN,,0,0,0,,咦？怎麼回事？
 Dialogue: 1,0:03:28.27,0:03:31.40,CN,,0,0,0,,不行不行  要微笑
 Dialogue: 1,0:03:31.84,0:03:34.84,CN,,0,0,0,,怎麼搞的  根本止不住…
-Dialogue: 1,0:03:41.43,0:03:43.40,CN,,0,0,0,,考試馬上開始
+Dialogue: 1,0:03:41.43,0:03:43.40,CN,,1080,0,0,,考試馬上開始
 Dialogue: 1,0:03:43.79,0:03:46.39,CN,,0,0,0,,請把文具以外的物品全部放進包裡
 Dialogue: 1,0:03:51.95,0:03:53.67,CN,,0,0,0,,請開始答題
 Dialogue: 1,0:03:58.36,0:04:02.06,CN,,0,0,0,,喂  古河  你畢業後打算幹什麼
