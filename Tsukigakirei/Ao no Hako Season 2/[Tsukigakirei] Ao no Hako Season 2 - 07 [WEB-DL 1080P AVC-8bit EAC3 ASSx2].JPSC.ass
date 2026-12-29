@@ -15,14 +15,14 @@ PlayResY: 1080
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Staff,筑紫古典S明朝体,64,&H001C2329,&H000000FF,&H00D0D9EB,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
 Style: Title,华康翩翩体W3-A,72,&H00121310,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
-Style: JP,Source Han Sans JP Medium,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,10,10,10,1
-Style: CN,思源黑体 Medium,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0,2,10,10,55,1
+Style: JP,Dream Han Sans J W21,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,2,10,10,10,1
+Style: CN,梦源黑体 SC W21,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,2,10,10,55,1
 Style: OP-JP,FOT-TsukuAntiqueSMin Std L,72,&H001C2329,&H000000FF,&H00D0D9EB,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,10,10,35,1
 Style: OP-CN,筑紫古典S明朝体,66,&H001C2329,&H000000FF,&H00D0D9EB,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,35,1
-Style: ED-JP,Source Han Serif JP Medium,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,10,10,20,1
-Style: ED-CN,思源宋体 Medium,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,20,1
-Style: 屏字-电视屏幕,思源黑体 Heavy,48,&H00373737,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,2,7,10,10,10,1
-Style: 屏字-手机屏幕,思源黑体 Medium,56,&H00DCDEE2,&H000000FF,&H005170E9,&H00AAA460,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
+Style: ED-JP,Dream Han Serif J W18,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.5,1,8,10,10,20,1
+Style: ED-CN,梦源宋体 SC W18,56,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,1,2,10,10,20,1
+Style: 屏字-电视屏幕,梦源黑体 SC W27,48,&H00373737,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,2,7,10,10,10,1
+Style: 屏字-手机屏幕,梦源黑体 SC W16,56,&H00DCDEE2,&H000000FF,&H005170E9,&H00AAA460,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
 Style: 屏字-菖蒲,华康翩翩体W5-A,56,&H00745CF6,&H000000FF,&H00EEEEF6,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,7,10,10,10,1
 Style: 屏字-新年贺卡,华康翩翩体W5-A,64,&H00342D31,&H000000FF,&H005170E9,&H00AAA460,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
 
@@ -531,21 +531,21 @@ Dialogue: 1,0:23:41.85,0:23:45.86,CN,,0,0,0,,下一集  1月4日
 Comment: 0,0:00:00.00,0:00:00.00,CN,,0,0,0,,Screen
 Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,,{\pos(296,218)\1c&HF6DD77&\4a&80&\blur0.5}倒计时演唱会现场直播
 Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,,{\pos(296,258)\1c&H8735F2&\4a&80&\blur0.5}与豪华明星阵容一起！
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{=38=39}{\fn思源黑体 Medium\b1\fs56\1c&HD053EA&\bord2\4a&80&\blur0.5\pos(1162,565)\1a&HFF&\3a&HFF&}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\1c&HD053EA&\bord2\blur0.5\pos(1162,565)\1a&HFF&\4a&HFF&}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HE988FE&\3a&HFF&\4a&HFF&\clip(-1024,-448,2944,579)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HE784FC&\3a&HFF&\4a&HFF&\clip(-1024,579,2944,582)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HE57FFB&\3a&HFF&\4a&HFF&\clip(-1024,582,2944,585)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HE37BF9&\3a&HFF&\4a&HFF&\clip(-1024,585,2944,588)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HE176F7&\3a&HFF&\4a&HFF&\clip(-1024,588,2944,591)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HDF72F6&\3a&HFF&\4a&HFF&\clip(-1024,591,2944,594)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HDD6EF4&\3a&HFF&\4a&HFF&\clip(-1024,594,2944,597)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HDA69F2&\3a&HFF&\4a&HFF&\clip(-1024,597,2944,600)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HD865F1&\3a&HFF&\4a&HFF&\clip(-1024,600,2944,603)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HD660EF&\3a&HFF&\4a&HFF&\clip(-1024,603,2944,606)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HD45CED&\3a&HFF&\4a&HFF&\clip(-1024,606,2944,609)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HD257EC&\3a&HFF&\4a&HFF&\clip(-1024,609,2944,612)}离跨年还有
-Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fn思源黑体 Medium\b1\fs56\bord2\blur0.5\pos(1162,565)\1c&HD053EA&\3a&HFF&\4a&HFF&\clip(-1024,612,2944,1638)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{=63=64}{\fs56\1c&HD053EA&\bord2\4a&80&\blur0.5\pos(1164,565)\1a&HFF&\3a&HFF&}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\1c&HD053EA&\bord2\blur0.5\pos(1164,565)\1a&HFF&\4a&HFF&}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HE988FE&\3a&HFF&\4a&HFF&\clip(-1024,-448,2944,579)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HE784FC&\3a&HFF&\4a&HFF&\clip(-1024,579,2944,582)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HE57FFB&\3a&HFF&\4a&HFF&\clip(-1024,582,2944,585)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HE37BF9&\3a&HFF&\4a&HFF&\clip(-1024,585,2944,588)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HE176F7&\3a&HFF&\4a&HFF&\clip(-1024,588,2944,591)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HDF72F6&\3a&HFF&\4a&HFF&\clip(-1024,591,2944,594)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HDD6EF4&\3a&HFF&\4a&HFF&\clip(-1024,594,2944,597)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HDA69F2&\3a&HFF&\4a&HFF&\clip(-1024,597,2944,600)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HD865F1&\3a&HFF&\4a&HFF&\clip(-1024,600,2944,603)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HD660EF&\3a&HFF&\4a&HFF&\clip(-1024,603,2944,606)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HD45CED&\3a&HFF&\4a&HFF&\clip(-1024,606,2944,609)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HD257EC&\3a&HFF&\4a&HFF&\clip(-1024,609,2944,612)}离跨年还有
+Dialogue: 0,0:02:23.41,0:02:24.67,屏字-电视屏幕,,0,0,0,gradient-fx,{\fs56\bord2\blur0.5\pos(1164,565)\1c&HD053EA&\3a&HFF&\4a&HFF&\clip(-1024,612,2944,1639)}离跨年还有
 Dialogue: 0,0:02:32.67,0:02:33.22,屏字-手机屏幕,,0,0,0,,{=25=42}{\an7\blur0.8\fs128\fscx100.15\fscy99.85\frz1.103\fax0.067\pos(1324.45,1116.32)}千夏！\N新年快乐！！
 Dialogue: 0,0:02:33.22,0:02:33.26,屏字-手机屏幕,,0,0,0,,{=25}{\an7\blur0.8\fs128\fscx99.58\fscy99.27\frz1.103\fax0.067\pos(1317.66,1113.12)}千夏！\N新年快乐！！
 Dialogue: 0,0:02:33.26,0:02:33.30,屏字-手机屏幕,,0,0,0,,{=25}{\an7\blur0.8\fs128\fscx97.96\fscy97.66\frz1.103\fax0.067\pos(1298.48,1104.21)}千夏！\N新年快乐！！
@@ -751,8 +751,6 @@ Data: 30,a-mo,u?S*V>7FE)DIC-W*B-TAZ:G9N-T5T-3UU:G-Z,7%W/$9N-T!R.$.C:D&F-W-Z)CQC<
 Data: 33,a-mo,u?S*V>7FE)DIC/72C:4)X:$=N-G%Y.SUU9T!X,4FG/7)N9DBC-$FC:G-S:D-S)CQC<X*J:WFO97R5:8BU)DIC?VR=-7-G3$=X.T%X.C:=8("P=SAV-41O.T9M.TEX,D1X+6R=:H*[-T5R,D2^ZIC2ZJS*[+_>ZI/TZ;_ZZ,WA[+_U)HU
 Data: 34,a-mo,u?S*V>7FE)DIC.D6G-T9V.$9N-4-W.CUU.45T,4ER94AN9G.B.T*B.4EZ.T:E)CQC<X*J:WFO97R5:8BU)DIC?VR=-7-G3$=X.T%X.C:=8("P=SAV.41O/4AM.D!Z,D!S+6R=:H*[-T5R,D:^Z:O?ZJWFZ:#/ZJS*ZJ?W[:?UZ:#8\\S@)HU
 Data: 37,a-mo,e{"uuid"#3A"8f150dcb-98ae-4c18-a587-5e1ee917e341"#2C"originalText"#3A"{\\fs64\\1c&H504A4C&\\frz353.2\\pos(1060#2C1062.67)}#E5#A5#BD"}
-Data: 38,aegisub/gradient-fx,u.8QQ@$"]/4"]-XQQ@$&]-#QQ,$!M-3QQ,$%Q-$!M-4!Q-#QR,#UV-#QR.4!M-4!Q,$%Q-#QR-$"]-3QR/4)Q,$%Q/$!M-4)V/#YX-T1U/4=Q.SQV/45O-D!S.D-W.T%Z,$%R.D1O-T9V/$1U.T-M.4=W,DAX-T9V.T)S.SQR-T5T,D%X-45Q/$=Z,$5X.SYS-DEQ-$-Z-$9M-4-V-SYR-$-R.$EU-3QW-4-O.4-R.D%W-D%R,$%R.D1O-DEX.$AV-T5M.D%T,D%X.D)W/45T-8QR@$![*EAQ-%5Z/$B'24MR-$![*EAQ-%1Q.4.&18QQ,$!M-#QR,$!M-4!Q-#QR-$!Q,$%M,45Q,$%V-#QR-$!M-4!Q,$%Q-(QQ@$![*EAQ-%:'2E:'2DMR-$![*EAQ-%:'2E:'2HQQ,$!M-#QR,$!M-4!Q-#QR-$!Q,$%M,45Q,$%V-#QR-$!M-4!Q,$%Q-(QQ@$![*EAY-$!Q-$!Q-$MR-$![*EAY-$!Q-$!Q-(QQ,$!M-#QR,$!M-4!Q-#QR-$!Q,$%M,45Q,$%V-#QR-$!M-4!Q,$%Q-!
-Data: 39,aegisub/gradient-fx-source,u2'FB<'^H>75[)$!M-$IQ-DIS-SYU-3QQ/D!S/D)U,D9X,/7RD_7NFSXHF,8IJY<FM9`FO:5M,$!M-#QQ,#R\8':OZI#>ZLK1[<O2Z,W4)%VF:'FV<6RC-6RG=T5W8$&D*EB%-$5T25%G8'*P=G1S8$2B*DAQ*FRC<(6S-#YV8("P=SAR-49S,$5W.3F^Z[;\[,?IZ<GU[,_9ZJS*
 Data: 42,_aegi_folddata,e0;1;1
 Data: 43,_aegi_folddata,e1;1;1
 Data: 44,_aegi_folddata,e0;1;2
@@ -769,3 +767,5 @@ Data: 54,_aegi_folddata,e0;1;7
 Data: 55,_aegi_folddata,e1;1;7
 Data: 56,_aegi_folddata,e0;1;8
 Data: 57,_aegi_folddata,e1;1;8
+Data: 63,aegisub/gradient-fx,u.8QQ@$"]/4"]-XQQ@$&]-#QQ,$!M-3QQ,$%Q-$!M-4!Q-#QR,#UV-#QR.4!M-4!Q,$%Q-#QR-$"]-3QR/4)Q,$%Q/$!M-4)W-#YX.$AQ.$9Y/#QV/45O-D9Y-4)X.$1R,$%R.D9O-4!T-D=R.$AM.4=W,D-Q/4-Y.T)Q.SQR-T5V,D1Z.49Q.41X,$5X.CYY-DEY/45Q-CQR-T5V,D-Z-DAS-D)X,$9R.#YS-D9Y.D=W.T9M-4%W.CYQ-$!U/$AS/#QW-4-O.T!W-T5Z/$9T@$&]-$IG3$!Q24EY/%:&/T%Q-$IG3$!Q2$!V-U6"@$!M-#QQ,$%M-#QR-$!Q,$%Q-$!M-3QN.4!M-45Q,$%Q-#QR-$!M-4!Q@$"]-$IG3$!Q2E:'2E:'/T%Q-$IG3$!Q2E:'2E:'@$!M-#QQ,$%M-#QR-$!Q,$%Q-$!M-3QN.4!M-45Q,$%Q-#QR-$!M-4!Q@$"]-$IG3$AQ-$!Q-$!Q/T%Q-$IG3$AQ-$!Q-$!Q@$!M-#QQ,$%M-#QR-$!Q,$%Q-$!M-3QN.4!M-45Q,$%Q-#QR-$!M-4!Q
+Data: 64,aegisub/gradient-fx-source,u2'FB<'^H>75[)$!M-$IQ-DIS-SYU-3QQ/D!S/D)U,D9X,/7RD_7NFSXHF,8IJY<FM9`FO:5M,$!M-#QQ,#R\8':T.4:=-7-G3%1Q.4.&13:=9G^S:$*=.'%G/$!G8'*M>8)Q,D6=='^T+$%R.D1M.49V+8XHJLPIN[DFO<4IPZDGH)E
